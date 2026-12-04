@@ -9,7 +9,7 @@ backend = "awww"
 args = []
 
 [backend.awww]
-args = []
+args = ["--transition-type", "random", "--transition-duration", "1.5", "--transition-fps", "60"]
 
 [backend.plasma]
 args = []
@@ -28,7 +28,7 @@ edge_margin = 24
 radius = 40
 
 [input]
-mouse = false
+mouse = true
 
 [animation]
 navigation_ms = 410
@@ -59,4 +59,5 @@ spinner = "#cdd0e6ff"
 
 [hooks]
 on_apply = [
+    "matugen image {path} --source-color-index 0",
 ]

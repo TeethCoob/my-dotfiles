@@ -1,0 +1,42 @@
+{
+  "layer": "top",
+  "position": "top",
+  "spacing": 5,
+
+  "modules-left": ["mpris"],
+  "modules-center": ["clock"],
+  "modules-right": ["tray", "wireplumber", "cpu", "memory", "battery"],
+
+  "cpu": {
+    "interval": 10,
+    "format": "{load:0.0f}% ",
+  },
+
+  "mpris": {
+    "format": "󰎇 {title} - {artist}",
+    "ignored-players": "zen-browser",
+  },
+
+  "wireplumber": {
+    "format": "{volume}% {icon}",
+    "format-icons": ["", "", " "],
+    "on-click": "pavucontrol",
+  },
+
+  "memory": {
+    "interval": 30,
+    "format": "{}% ",
+  },
+
+  "battery": {
+    "format": "{capacity}% {icon}",
+    "format-icons": {
+      "default": [" ", " ", " ", " ", " "],
+      "charging": "󱐋",
+    },
+  },
+
+  "clock": {
+    "format": "{:%d %B | %a %H:%M}",
+  },
+}

@@ -9,7 +9,7 @@ backend = "awww"
 args = []
 
 [backend.awww]
-args = ["--transition-type", "random", "--transition-duration", "1.5", "--transition-fps", "60"]
+args = ["--transition-type", "random", "--transition-duration", "1.3", "--transition-fps", "90"]
 
 [backend.plasma]
 args = []

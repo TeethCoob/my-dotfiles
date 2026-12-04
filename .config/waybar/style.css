@@ -1,0 +1,19 @@
+* {
+    font-family: "JetBrainsMono NF";
+    font-size: 17px;
+}
+
+window#waybar {
+    background-color: rgba(17, 13, 26, 0.85);
+}
+
+#tray,
+#cpu,
+#memory,
+#wireplumber,
+#clock,
+#mpris,
+#battery {
+    padding: 0px 3px;
+    margin: 5px 5px;
+}

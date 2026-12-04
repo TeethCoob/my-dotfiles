@@ -1,0 +1,6 @@
+[config]
+
+[templates.mango]
+input_path = '~/.config/matugen/templates/mangowm.conf'
+output_path = '~/.config/mango/colors.conf'
+post_hook = 'mmsg dispatch reload_config'

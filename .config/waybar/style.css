@@ -6,11 +6,11 @@
 }
 
 window#waybar {
-    background-color: rgba(17, 13, 26, 0.85);
+    background-color: @background;
 }
 
 #workspaces button.active {
-    background-color: @primary-container;
+    background-color: @on_secondary;
 }
 
 #tray,

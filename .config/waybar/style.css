@@ -1,3 +1,5 @@
+@import "colors.css";
+
 * {
     font-family: "JetBrainsMono NF";
     font-size: 17px;
@@ -7,7 +9,12 @@ window#waybar {
     background-color: rgba(17, 13, 26, 0.85);
 }
 
+#workspaces button.active {
+    background-color: @primary-container;
+}
+
 #tray,
+#workspaces,
 #cpu,
 #memory,
 #wireplumber,

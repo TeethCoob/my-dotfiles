@@ -4,3 +4,8 @@
 input_path = '~/.config/matugen/templates/mangowm.conf'
 output_path = '~/.config/mango/colors.conf'
 post_hook = 'mmsg dispatch reload_config'
+
+[templates.waybar]
+input_path = '~/.config/matugen/templates/waybar.css'
+output_path = '~/.config/waybar/colors.css'
+post_hook = 'pkill -SIGUSR2 waybar'

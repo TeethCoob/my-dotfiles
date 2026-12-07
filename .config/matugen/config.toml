@@ -28,3 +28,8 @@ post_hook   = '''
   ln -nfs "$HOME/.config/matugen/generated/foot-colors.ini" "$HOME/.config/foot/foot-colors.ini"
   touch "$HOME/.config/foot/foot.ini" || :
 '''
+
+[templates.mako]
+input_path = '~/.config/matugen/templates/mako'
+output_path = '~/.config/mako/mako-colors'
+post_hook = 'makoctl reload'

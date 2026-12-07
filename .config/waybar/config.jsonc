@@ -23,6 +23,7 @@
   "wireplumber": {
     "format": "{volume}% {icon}",
     "format-icons": ["", "", " "],
+    "format-muted": "",
     "on-click": "pavucontrol",
   },
 

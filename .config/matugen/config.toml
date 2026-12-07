@@ -21,7 +21,7 @@ output_path = '~/.config/gtk-4.0/colors.css'
 post_hook = '~/.config/matugen/post-hook-scripts/gtk-themes-reload.sh'
 
 [templates.foot]
-input_path  = 'path/to/template'
+input_path  = '~/.config/matugen/templates/foot.css'
 output_path = '~/.config/matugen/generated/foot-colors.ini'
 post_hook   = '''
   pkill -SIGUSR1 foot

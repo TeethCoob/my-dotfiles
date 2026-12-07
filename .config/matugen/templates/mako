@@ -1,7 +1,6 @@
 # Material You colors
 
-background-color={{colors.on_primary.default.hex}}
-text-color={{colors.tertiary.default.hex}}
+background-color={{colors.background.default.hex}}
 border-color={{colors.tertiary_container.default.hex}}
 # Per-mode settings
 

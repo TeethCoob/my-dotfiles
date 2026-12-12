@@ -1,3 +1,5 @@
+@import "colors.rasi"
+
 configuration {
 /*	modes: "window,drun,run,ssh";*/
 	font: "Noto Color Emoji 12, JetBrainsMono NF 12";
